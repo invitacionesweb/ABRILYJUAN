@@ -1,5 +1,5 @@
 
-const scriptUrl = 'https://script.google.com/macros/s/AKfycbwgBnWsJ-2VCFMcM0Vx88NUh9jg0A-fMdQEIDmVo_vTUeucSg6BcRiReejZBNCMukzf/exec';
+const scriptUrl = 'https://script.google.com/macros/s/AKfycbwkvsASOAgFjRYG4Myq8Xp_aElMkiVVqB5T7VLNNtQKrN6Iea6dR0N4PwygtwgqiVmn/exec';
 const form = document.forms['asistenciaform'];
 
 form.addEventListener('submit', e => {
